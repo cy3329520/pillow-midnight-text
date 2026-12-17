@@ -13,11 +13,9 @@ import { join } from 'node:path';
 
 const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
-// Refined after a first draft: the em dash gives the closing period its
-// snap, per the judge brief's emphasis on the last beat.
-const ENTRY =
-  "Stop rehearsing tomorrow's argument on me — I have heard every " +
-  'version, and you win in all of them.\n';
+// Final entry text (113 characters including the trailing newline),
+// polished in a second pass after the first draft.
+const ENTRY = "You drool like a Saint Bernard and flip me over at 3 AM just to chase the cold side like I am a seasonal resort.\n";
 
 // The gate accepts 1 to 140 characters of UTF-8 text; fail loudly rather
 // than hand in an entry that would be refused if the line is ever edited.
